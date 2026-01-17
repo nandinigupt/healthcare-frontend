@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🏥 Mini Healthcare Support Web App 📌 Project Overview
 
-## Getting Started
+This is a Mini Healthcare Support Web App designed for NGOs to assist patients and volunteers through a simple web interface. The application allows users to submit support requests and interact with an AI-powered chatbot for instant guidance.
 
-First, run the development server:
+The focus of this project is clarity, usability, and meaningful AI integration, not complexity.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🛠️ Tech Stack Frontend
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Next.js (App Router)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+React.js
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Tailwind CSS
 
-## Learn More
+Fetch API for backend communication
 
-To learn more about Next.js, take a look at the following resources:
+Backend
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Node.js
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Express.js
 
-## Deploy on Vercel
+REST APIs
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Simple rule-based AI logic
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🤖 AI / Automation Idea Healthcare AI Assistant (Chatbot)
+
+Handles frequently asked questions such as:
+
+How to get medical help
+
+Volunteer registration
+
+Response timelines
+
+Service cost
+
+Uses keyword-based NLP logic to generate instant replies
+
+Reduces manual workload for NGO staff
+
+Auto-Response Feature
+
+When a support form is submitted:
+
+User receives an automatic confirmation message
+
+Backend generates a basic summary of the request for NGO review
+
+🏥 NGO Use-Case
+
+This app can be used by healthcare NGOs to:
+
+Collect patient and volunteer requests efficiently
+
+Provide 24/7 instant assistance using the AI chatbot
+
+Reduce response time and manual effort
+
+Maintain structured data for future follow-ups
+
+Ideal for:
+
+Free health camps
+
+Volunteer-driven healthcare initiatives
+
+Community medical support programs
